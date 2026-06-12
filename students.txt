@@ -1,0 +1,15 @@
+Garcia
+I
+15
+Martinez
+O
+12
+Adams
+I
+6
+Robinson
+O
+9
+Kim
+I
+14

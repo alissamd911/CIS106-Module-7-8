@@ -1,0 +1,15 @@
+Laptop
+3
+850
+Mouse
+15
+20
+Monitor
+4
+150
+Keyboard
+6
+45
+DeskChair
+2
+120
